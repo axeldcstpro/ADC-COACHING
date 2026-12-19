@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ADC Coaching – Promo Linktree et Skool</title>
+<meta name="claude:search" content="Mini vidéo promo animée au format vertical pour ADC Coaching. Elle présente d'abord la page Linktree puis l'espace Skool (programmes, visios interactives, communauté), avec lecture, pause, relecture et boutons d'accès. Style motion design, noir, blanc et vert.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--fg:#fff;--ac:#2ee66b;--mut:#9a9a9a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#000;color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+body{display:flex;align-items:center;justify-content:center}
+#stage{position:relative;height:min(100%,calc(100vw*16/9));aspect-ratio:9/16;background:var(--bg);overflow:hidden;container-type:inline-size;cursor:pointer}
+.h{font-family:Anton,Impact,'Arial Narrow',sans-serif;text-transform:uppercase;line-height:1;letter-spacing:.01em}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:9cqw;gap:5cqw;opacity:0;visibility:hidden;transition:opacity .35s}
+.scene.on{opacity:1;visibility:visible}
+.big{font-size:17cqw}.mid{font-size:11cqw}
+.ac{color:var(--ac)}
+.cap{font-size:4.2cqw;color:var(--mut)}
+.pop{opacity:0;transform:translateY(5cqw)}
+.on .pop{animation:in .5s forwards;animation-delay:calc(var(--d,0)*1s)}
+@keyframes in{to{opacity:1;transform:none}}
+.btn{display:flex;align-items:center;justify-content:space-between;padding:4.5cqw 5cqw;border:.5cqw solid #fff;border-radius:50cqw;font-weight:700;font-size:4.6cqw;background:#111}
+.btn i{width:3cqw;height:3cqw;border-radius:50%;background:var(--ac)}
+.card{padding:5cqw;border-radius:4cqw;background:#161616;border-left:1.2cqw solid var(--ac);font-size:5cqw;font-weight:700}
+.card small{display:block;margin-top:1.5cqw;font-size:3.6cqw;font-weight:400;color:var(--mut)}
+.live{display:inline-block;width:3cqw;height:3cqw;border-radius:50%;background:#ff3b30;margin-right:2cqw;animation:p 1s infinite}
+@keyframes p{50%{opacity:.25}}
+.bar{position:absolute;top:calc(2.5cqw + env(safe-area-inset-top,0px));left:4cqw;right:4cqw;display:flex;gap:1.2cqw;z-index:5}
+.bar b{flex:1;height:1cqw;background:#333;border-radius:1cqw;overflow:hidden}
+.bar b span{display:block;height:100%;width:0;background:#fff}
+.ctl{position:absolute;bottom:calc(3cqw + env(safe-area-inset-bottom,0px));left:0;right:0;display:flex;justify-content:center;gap:3cqw;z-index:5}
+.ctl button{font:inherit;font-size:3.6cqw;color:#fff;background:#222;border:0;border-radius:50cqw;padding:2cqw 5cqw;cursor:pointer}
+.cta a{text-decoration:none;color:inherit}
+.cta .btn:first-of-type{background:var(--ac);color:#000;border-color:var(--ac)}
+.cta .btn:first-of-type i{background:#000}
+#toast{position:absolute;left:50%;bottom:16cqw;transform:translateX(-50%);background:#fff;color:#000;padding:2.5cqw 5cqw;border-radius:50cqw;font-size:3.6cqw;font-weight:700;opacity:0;transition:opacity .3s;z-index:6;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.on .pop{animation-duration:.01s}.live{animation:none}}
+</style>
+</head>
+<body>
+<div id="stage" aria-label="Vidéo promo ADC Coaching">
+  <div class="bar" id="bar"></div>
+
+  <section class="scene" data-d="3.5">
+    <p class="cap pop" style="--d:.1">ADC Coaching</p>
+    <h1 class="h big pop" style="--d:.3">Un seul lien.</h1>
+    <h1 class="h big ac pop" style="--d:1.1">Tout ton coaching.</h1>
+  </section>
+
+  <section class="scene" data-d="6">
+    <p class="cap pop" style="--d:.1">Étape 1 : mon Linktree</p>
+    <h2 class="h mid pop" style="--d:.2">Tout est au même endroit</h2>
+    <div class="btn pop" style="--d:.9">Mes programmes <i></i></div>
+    <div class="btn pop" style="--d:1.5">Coaching digital et physique <i></i></div>
+    <div class="btn pop" style="--d:2.1">Ma chaîne YouTube <i></i></div>
+    <div class="btn pop" style="--d:2.7">Mon Instagram <i></i></div>
+  </section>
+
+  <section class="scene" data-d="3">
+    <p class="cap pop" style="--d:.1">Étape 2</p>
+    <h2 class="h big pop" style="--d:.3">Puis rejoins</h2>
+    <h2 class="h big ac pop" style="--d:.9">mon espace Skool</h2>
+  </section>
+
+  <section class="scene" data-d="8">
+    <h2 class="h mid pop" style="--d:.1">Dans mon Skool</h2>
+    <div class="card pop" style="--d:.7">Mes programmes<small>Cap Forme, Cap Muscle, Half Body</small></div>
+    <div class="card pop" style="--d:2.4"><span class="live"></span>Visios interactives<small>Tu poses tes questions en direct</small></div>
+    <div class="card pop" style="--d:4.1">Une communauté<small>Tu n'es plus seul face à ton programme</small></div>
+  </section>
+
+  <section class="scene cta" data-d="6">
+    <h2 class="h mid pop" style="--d:.1">Prêt à passer à l'action ?</h2>
+    <a class="btn pop" style="--d:.8" data-k="linktree" href="#">Ouvrir mon Linktree <i></i></a>
+    <a class="btn pop" style="--d:1.3" data-k="skool" href="#">Rejoindre mon Skool <i></i></a>
+    <p class="cap pop" style="--d:1.8">Sportivement, Axel · ADC Coaching</p>
+  </section>
+
+  <div id="toast">Ajoute ton lien dans LINKS en haut du script</div>
+  <div class="ctl"><button id="pp">Pause</button><button id="rp">Rejouer</button></div>
+</div>
+
+<script>
+// Colle ici tes vrais liens
+var LINKS={linktree:"",skool:""};
+
+var sc=[].slice.call(document.querySelectorAll('.scene'));
+var durs=sc.map(function(s){return +s.dataset.d*1000});
+var total=durs.reduce(function(a,b){return a+b},0);
+var bar=document.getElementById('bar'),fills=[];
+durs.forEach(function(){var b=document.createElement('b'),s=document.createElement('span');b.appendChild(s);bar.appendChild(b);fills.push(s)});
+var t=0,playing=true,cur=-1,last=Date.now();
+
+function show(i){
+  sc.forEach(function(s,k){s.classList.remove('on')});
+  void sc[i].offsetWidth;
+  sc[i].classList.add('on');
+  cur=i;
+}
+function tick(){
+  var n=Date.now(),dt=n-last;last=n;
+  if(playing){t=Math.min(t+dt,total-1)}
+  var acc=0,i=0;
+  while(i<durs.length-1&&t>=acc+durs[i]){acc+=durs[i];i++}
+  if(i!==cur)show(i);
+  fills.forEach(function(f,k){
+    var p=k<i?1:k>i?0:(t-acc)/durs[k];
+    f.style.width=(p*100)+'%';
+  });
+}
+setInterval(tick,50);show(0);
+
+function setPlay(v){playing=v;last=Date.now();document.getElementById('pp').textContent=v?'Pause':'Lecture'}
+document.getElementById('pp').onclick=function(e){e.stopPropagation();setPlay(!playing)};
+document.getElementById('rp').onclick=function(e){e.stopPropagation();t=0;cur=-1;setPlay(true)};
+// Toucher l'écran : scène suivante
+document.getElementById('stage').addEventListener('click',function(e){
+  if(e.target.closest('a')||e.target.closest('button'))return;
+  var acc=0,i=0;
+  for(;i<durs.length;i++){if(t<acc+durs[i])break;acc+=durs[i]}
+  t=i>=durs.length-1?0:acc+durs[i];cur=-1;
+});
+// Boutons finaux
+[].forEach.call(document.querySelectorAll('.cta a'),function(a){
+  a.addEventListener('click',function(e){
+    var u=LINKS[a.dataset.k];
+    if(u){a.href=u;a.target='_blank';a.rel='noopener';return}
+    e.preventDefault();
+    var T=document.getElementById('toast');T.style.opacity=1;
+    setTimeout(function(){T.style.opacity=0},2200);
+  });
+});
+</script>
+</body>
+</html>
